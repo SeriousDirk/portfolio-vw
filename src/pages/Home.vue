@@ -6,7 +6,7 @@
         <h1 class="name">Влад Шубин</h1>
         <h3 class="nickname">(Vlad Wild)</h3>
         <h3 class="info">Fullstack-разработчик | Умный дом и автоматизация<br />
-            26 лет, Краснодар</h3>
+            27 лет, Краснодар</h3>
     </div>
     <div class="about">
         <div class="frame">
